@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Raccoon Connector Plugin Index",
+    "zh": "小浣熊连接器插件索引"
+  },
+  "description": {
+    "en": "Plugin market index for dsh-raccoon-connect.",
+    "zh": "小浣熊连接器（dsh-raccoon-connect）的 DSH 插件市场索引。"
+  },
+  "metadata": {
+    "categories": {
+      "llm-provider": {
+        "title": {
+          "en": "LLM Providers",
+          "zh": "模型供应商"
+        }
+      }
+    },
+    "labels": {
+      "requires-account": {
+        "title": {
+          "en": "Requires Account",
+          "zh": "需要账号"
+        }
+      }
+    },
+    "sortKeys": {
+      "updated": {
+        "title": {
+          "en": "Updated",
+          "zh": "更新时间"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-raccoon-connect",
+      "title": {
+        "en": "Raccoon Connector",
+        "zh": "小浣熊连接器"
+      },
+      "description": {
+        "en": "Use 商汤小浣熊 (xiaohuanxiong.com) Token credits inside DeepSeek Harness as an LLM provider.",
+        "zh": "在 DeepSeek Harness 中使用商汤小浣熊（xiaohuanxiong.com）账号的 Token 积分作为 LLM 供应商。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJhY2Nvb24iPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJyYy1iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzYjZmZDgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWYzZDdhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNCIgZmlsbD0idXJsKCNyYy1iZykiLz4KICA8cGF0aCBkPSJNMTQgMjIgTDIzIDE0IEwyOCAyMyBaIiBmaWxsPSIjZjJmNWZiIi8+CiAgPHBhdGggZD0iTTUwIDIyIEw0MSAxNCBMMzYgMjMgWiIgZmlsbD0iI2YyZjVmYiIvPgogIDxlbGxpcHNlIGN4PSIzMiIgY3k9IjM2IiByeD0iMTkiIHJ5PSIxNiIgZmlsbD0iI2YyZjVmYiIvPgogIDxwYXRoIGQ9Ik0xMyAzMyBDMTcgMjcgMjYgMjcgMzEgMzIgQzI3IDM5IDE4IDQwIDEzIDMzIFoiIGZpbGw9IiMyNTMxNGEiLz4KICA8cGF0aCBkPSJNNTEgMzMgQzQ3IDI3IDM4IDI3IDMzIDMyIEMzNyAzOSA0NiA0MCA1MSAzMyBaIiBmaWxsPSIjMjUzMTRhIi8+CiAgPGNpcmNsZSBjeD0iMjIiIGN5PSIzMyIgcj0iMi42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iNDIiIGN5PSIzMyIgcj0iMi42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMjIuNCIgY3k9IjMzLjIiIHI9IjEuMiIgZmlsbD0iIzI1MzE0YSIvPgogIDxjaXJjbGUgY3g9IjQxLjYiIGN5PSIzMy4yIiByPSIxLjIiIGZpbGw9IiMyNTMxNGEiLz4KICA8cGF0aCBkPSJNMjcgNDEgUTMyIDQ1IDM3IDQxIFEzNCA0NyAzMiA0NyBRMzAgNDcgMjcgNDEgWiIgZmlsbD0iIzI1MzE0YSIvPgo8L3N2Zz4K",
+      "author": "nk6tnyvw2z-pixel",
+      "homepage": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect#readme",
+      "repository": {
+        "url": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect"
+      },
+      "metadata": {
+        "category": "llm-provider",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "xiaohuanxiong",
+          "llm",
+          "provider"
+        ],
+        "labels": [
+          "requires-account"
+        ],
+        "sortKeys": {
+          "updated": 1797353860
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797353860,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797348000,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

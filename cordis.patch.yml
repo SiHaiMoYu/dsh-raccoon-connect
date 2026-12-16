@@ -1,0 +1,5 @@
+# Inserts the 小浣熊 (Raccoon) provider bundle into the profile. It does not
+# touch the default model selection: pick a 小浣熊 model in the model picker.
+- insert:
+    - id: llm-raccoon
+      name: 'dsh-raccoon-connect'

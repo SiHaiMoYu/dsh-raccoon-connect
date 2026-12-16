@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Raccoon Connector",
+    "description": "Use the Token credits of your 商汤小浣熊 (xiaohuanxiong.com) account inside DeepSeek Harness to call SenseNova, GLM, Kimi and other models. Open Settings → Plugin settings → Raccoon Connector to sign in by QR code or import a token, see your available credits, and choose which models to enable. Enabled models appear in the usual model picker, and each chat consumes your account credits according to the model's multiplier. The sign-in credential is kept in the DSH credential store; turning the plugin off removes its models from the picker while keeping the credential for the next enable.",
+    "detail": "docs/DETAIL.md"
+  }
+}

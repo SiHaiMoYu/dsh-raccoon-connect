@@ -1,0 +1,72 @@
+{
+  "name": "dsh-raccoon-connect",
+  "version": "0.1.1",
+  "description": "Use 商汤小浣熊 (xiaohuanxiong.com) Token credits inside DeepSeek Harness as an LLM provider.",
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "node scripts/pack-release.mjs"
+  },
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./assets/icon.svg",
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "assets",
+    "README.md",
+    "PRIVACY.md",
+    "RELEASE_NOTES.md",
+    "docs",
+    "LICENSE"
+  ],
+  "author": "nk6tnyvw2z-pixel",
+  "license": "MIT",
+  "homepage": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "xiaohuanxiong",
+    "llm",
+    "provider"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-llm-pi-ai": ">=0.2.0-rc.2",
+    "@earendil-works/pi-ai": ">=0.85.1 <2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

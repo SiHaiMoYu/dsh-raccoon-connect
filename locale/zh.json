@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "小浣熊连接器",
+    "description": "用小浣熊（xiaohuanxiong.com）账号里的 Token 积分，在 DeepSeek Harness 里直接调用 SenseNova、GLM、Kimi 等模型。在「设置 → 插件设置 → 小浣熊连接器」里扫码登录或导入 Token，查看可用积分，并勾选要启用的模型；模型会出现在常用的模型选择器里，每次对话会按模型倍率消耗你账号的积分。登录凭据保存在 DSH 的凭据库里；关闭插件后模型从选择器消失，凭据仍保留，重新启用即可继续使用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
