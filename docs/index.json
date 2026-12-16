@@ -37,7 +37,7 @@
   },
   "plugins": [
     {
-      "name": "@nk6tnyvw2z-pixel/dsh-raccoon-connect",
+      "name": "@jamesguooo/dsh-raccoon-connect",
       "title": {
         "en": "Raccoon Connector",
         "zh": "小浣熊连接器"

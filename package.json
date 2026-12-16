@@ -1,5 +1,5 @@
 {
-  "name": "@nk6tnyvw2z-pixel/dsh-raccoon-connect",
+  "name": "@jamesguooo/dsh-raccoon-connect",
   "version": "0.1.1",
   "description": "Use 商汤小浣熊 (xiaohuanxiong.com) Token credits inside DeepSeek Harness as an LLM provider.",
   "type": "module",
@@ -33,6 +33,9 @@
   ],
   "author": "nk6tnyvw2z-pixel",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect#readme",
   "repository": {
     "type": "git",
