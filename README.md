@@ -31,20 +31,20 @@ dsh plugin --profile desktop add "link:D:/DSH/plugins/dsh-raccoon-connect"
 
 ```powershell
 Get-Content "$env:USERPROFILE\.dsh\profiles\desktop\package.json"
-# dependencies 中出现 "dsh-raccoon-connect": "link:..."，dsh.profile.bundles 中出现 "dsh-raccoon-connect"
+# dependencies 中出现 "@jamesguooo/dsh-raccoon-connect": "link:..."，dsh.profile.bundles 中出现 "@jamesguooo/dsh-raccoon-connect"
 ```
 
 也可直接从 npm 安装（若已发布）：
 
 ```powershell
-dsh plugin --profile desktop add dsh-raccoon-connect
+dsh plugin --profile desktop add @jamesguooo/dsh-raccoon-connect
 ```
 
 也可以在 DSH 的插件市场索引中添加仓库里的 `market/index.json`（发布并推送后可用）：
 
 `https://raw.githubusercontent.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/main/market/index.json`
 
-添加索引后在“发现”页搜索 `dsh-raccoon-connect`，安装 `0.1.1`。自建索引的更新与托管方式见 [market/index.json](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/blob/main/market/index.json)。
+添加索引后在“发现”页搜索 `@jamesguooo/dsh-raccoon-connect`，安装 `0.1.1`。自建索引的更新与托管方式见 [market/index.json](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/blob/main/market/index.json)。
 
 ## 使用
 
