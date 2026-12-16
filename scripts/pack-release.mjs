@@ -27,7 +27,10 @@ const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'))
 const dist = join(root, 'dist')
 const name = pkg.name
 const version = pkg.version
-const tgzName = `${name}-${version}.tgz`
+// 作用域包名 @scope/name 在 pnpm pack 时会生成 scope-name-version.tgz
+// 统一转换：去掉 @，把 / 换成 -
+const tgzSafeName = name.replace(/^@/, '').replace(/\//g, '-')
+const tgzName = `${tgzSafeName}-${version}.tgz`
 
 // 1. 清理并创建 dist/
 rmSync(dist, { recursive: true, force: true })

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-raccoon-connect",
+  "name": "@nk6tnyvw2z-pixel/dsh-raccoon-connect",
   "version": "0.1.1",
   "description": "Use 商汤小浣熊 (xiaohuanxiong.com) Token credits inside DeepSeek Harness as an LLM provider.",
   "type": "module",
