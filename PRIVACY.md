@@ -1,8 +1,8 @@
 # 隐私与权限声明
 
 - 适用插件：`dsh-raccoon-connect`
-- 适用版本：`0.1.1`
-- 更新日期：2026-12-16
+- 适用版本：`0.1.2`
+- 更新日期：2026-12-17
 - 维护者：`nk6tnyvw2z-pixel`
 - 联系与问题反馈：<https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/issues>
 

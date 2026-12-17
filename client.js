@@ -5,7 +5,7 @@
  * requested through the module loader factory.
  */
 window.__ModuleLoader__.load({
-  id: "dsh-raccoon-connect",
+  id: "@jamesguooo/dsh-raccoon-connect",
   factory: (require) => {
     const React = require("react")
     const h = React.createElement

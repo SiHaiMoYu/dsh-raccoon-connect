@@ -1,5 +1,22 @@
 # 版本更新说明
 
+## v0.1.2 — 2026-12-17
+
+修复插件改名为 `@jamesguooo/dsh-raccoon-connect` 后，“设置 → 插件设置”里入口消失的问题。
+
+### 修复
+
+- **对齐模块名与包名**：`cordis.patch.yml` 的 Loader 行名、`client.js` 的模块注册 id、`lib/paths.js` 中的包名常量都改为 `@jamesguooo/dsh-raccoon-connect`，与 `package.json` 的 name 一致。DSH 客户端资源图据此重新包含该插件，设置卡片恢复显示。
+- **自动发现 profile 数据目录**：`lib/paths.js` 按新包名在 profile 的 `dependencies` / `node_modules` 中查找插件，原 `.dsh-raccoon-connect` 数据目录无需迁移（沿用原目录）。
+
+### 安装 / 升级
+
+```powershell
+dsh plugin --profile desktop add @jamesguooo/dsh-raccoon-connect@0.1.2
+```
+
+注意：旧版 `dsh-raccoon-connect` 形参（无 scope）的安装需先移除，再安装新包名。
+
 ## v0.1.1 — 2026-12-16
 
 针对小浣熊上游临时风控（错误码 200109「检测到异常调用或非官方客户端访问」）的稳定性更新。
@@ -20,7 +37,7 @@
 ### 安装
 
 ```powershell
-dsh plugin --profile desktop add dsh-raccoon-connect@0.1.1
+dsh plugin --profile desktop add @jamesguooo/dsh-raccoon-connect@0.1.1
 ```
 
 ## v0.1.0 — 2026-12-15
@@ -47,7 +64,7 @@ dsh plugin --profile desktop add dsh-raccoon-connect@0.1.1
 ### 安装
 
 ```powershell
-dsh plugin --profile desktop add dsh-raccoon-connect@0.1.0
+dsh plugin --profile desktop add @jamesguooo/dsh-raccoon-connect@0.1.0
 ```
 
 重启 DSH 后，在“设置 → 插件设置 → 小浣熊连接器”中使用。

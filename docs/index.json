@@ -65,10 +65,20 @@
           "requires-account"
         ],
         "sortKeys": {
-          "updated": 1797353860
+          "updated": 1797516611
         }
       },
       "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1797516611,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
         {
           "version": "0.1.1",
           "publishTimestamp": 1797353860,

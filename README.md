@@ -44,7 +44,7 @@ dsh plugin --profile desktop add @jamesguooo/dsh-raccoon-connect
 
 `https://raw.githubusercontent.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/main/market/index.json`
 
-添加索引后在“发现”页搜索 `@jamesguooo/dsh-raccoon-connect`，安装 `0.1.1`。自建索引的更新与托管方式见 [market/index.json](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/blob/main/market/index.json)。
+添加索引后在“发现”页搜索 `@jamesguooo/dsh-raccoon-connect`，安装 `0.1.2`。自建索引的更新与托管方式见 [market/index.json](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect/blob/main/market/index.json)。
 
 ## 使用
 
