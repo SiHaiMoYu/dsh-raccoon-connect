@@ -2,8 +2,6 @@
 
 在 DeepSeek Harness 里使用 **商汤小浣熊（[xiaohuanxiong.com](https://xiaohuanxiong.com)）** 账号的 Token 积分，把它当成一个 LLM 供应商：SenseNova、GLM、Kimi 等模型会出现在 DSH 常用的模型选择器里，每次对话按模型倍率消耗小浣熊账号的积分。
 
-功能与 `@sixzjd/dsh-workbuddy-connect` 类似，只是上游换成了小浣熊。
-
 ## 功能
 
 - **扫码登录**：在设置卡片里点「扫码登录」，卡片会显示二维码；用手机微信扫码并在手机上完成登录。二维码在取消或过期后会自动生成新的；登录成功后卡片自动刷新为「已登录」。
